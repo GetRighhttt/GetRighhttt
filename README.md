@@ -63,8 +63,7 @@ canceled and when.
 
 ## What I work with
 
-Android is where I'm most comfortable. These are some of the languages and tools
-I work with or have explored in my repos.
+Android is where I'm most comfortable. Most of my work is in Android now. I built a lot of iOS apps in Swift and SwiftUI when I was learning mobile development, and lately I’ve been getting back into it. These are some of the languages and tools I work with or have explored in my repos.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3D8C40?style=for-the-badge&logo=android&logoColor=white)

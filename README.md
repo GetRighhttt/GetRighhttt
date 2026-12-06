@@ -21,32 +21,23 @@ understood at the time.
 
 ![GitHub portfolio breakdown with repository and app platform counts](assets/github-breakdown.svg)
 
-## A few projects
+## Selected projects
 
-### [Recipe Compose](https://github.com/GetRighhttt/RecipeCompose)
+### [Crumbtrail](https://github.com/GetRighhttt/Crumbtrail)
 
-I started this one to learn Jetpack Compose. It grew into an app for finding
-recipes, saving meals, and looking up nearby places to eat. I later moved it to
-Compose Multiplatform so Android and iOS could share the screens and still use
-their own maps.
+Crumbtrail started as a recipe browser. It grew into an app for exploring cuisines, collecting country stamps, and finding nearby restaurants. Android uses Jetpack Compose and iOS uses SwiftUI. Both share Kotlin code for search, saved dishes, and network requests.
 
-### [KidCreations](https://github.com/GetRighhttt/GRDrawingApp)
+### [Rick and Morty for Android](https://github.com/GetRighhttt/Rick-and-Morty)
 
-This was my first Udemy project. It's a small Android drawing app that uses
-Canvas. I came back to it later and added undo, redo, and a way to save drawings
-as PNGs.
+I returned to an older Android app and added Paging 3 while keeping the existing Views. I made search and filters work with pagination, updated the screens for edge-to-edge layout, and wrote tests for the paging logic.
 
-### [MVVM 2026](https://github.com/GetRighhttt/Stefan-Mvvm-2026)
+### [Pokédex for iOS](https://github.com/GetRighhttt/PokedexApp)
 
-This started as a StateFlow example. I turned it into an Android reference with
-the same login screen built in XML and Compose. Both use the same ViewModel,
-so I can compare the two without changing how the form works.
+I turned an early SwiftUI project into an illustrated field guide. You can compare Pokémon stats, save favorites, and follow branching evolution families. The evolution screen uses Swift task groups to load branches concurrently and keeps them in display order.
 
-### [Kotlin Football Game Lab](https://github.com/GetRighhttt/Famu-Kotlin-Arena-Game/tree/develop)
+### [Ospreys vs Boars](https://github.com/GetRighhttt/Ospreys-vs-Boars)
 
-A little football game where you steer a FAMU runner past BCU defenders. I built
-it in runnable steps so I could work through how a game loop moves players and
-how Canvas draws each frame.
+A football game where you juke and spin past defenders on a 100-yard run. I used Kotlin to share the game loop and rendering across Android, iOS, and desktop. You can play with touch or a keyboard.
 
 ## Notes and examples
 

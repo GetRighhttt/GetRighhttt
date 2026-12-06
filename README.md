@@ -51,7 +51,7 @@ canceled and when.
 ![Stefan's GitHub Contributions](https://raw.githubusercontent.com/GetRighhttt/GetRighhttt/output/github-contribution-grid-snake-dark.svg)
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/f1/e7/34/f1e734f9cade86fe737a9aa404ad5677.gif" alt="Animated mobile engineering banner" />
+  <img src="assets/stefan-typing.gif" alt="Cartoon of Stefan nodding as he types at his desk" />
 </p>
 
 ## What I work with

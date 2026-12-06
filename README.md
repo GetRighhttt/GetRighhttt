@@ -19,6 +19,8 @@ something. A few started with one thing I wanted to understand and turned into
 apps I kept adding to. I like having the old commits around so I can see what I
 understood at the time.
 
+![GitHub portfolio breakdown with repository and app platform counts](assets/github-breakdown.svg)
+
 ## A few projects
 
 ### [Recipe Compose](https://github.com/GetRighhttt/RecipeCompose)

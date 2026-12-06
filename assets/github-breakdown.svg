@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" role="img" aria-labelledby="title description">
+  <title id="title">GitHub portfolio breakdown</title>
+  <desc id="description">App and game repos: 21, Courses and demos: 43, Language practice: 15, Forks: 2, Profile and config: 2, Android: 15, iOS: 9, Desktop: 1. Each app edition counts once per supported platform.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2328; }
+    .surface { fill: #fff; stroke: #d1d9e0; }
+    .rule { stroke: #d1d9e0; }
+    .title { font-size: 27px; font-weight: 650; }
+    .heading { font-size: 19px; font-weight: 650; }
+    .label, .value { font-size: 16px; }
+    .value { font-weight: 650; font-variant-numeric: tabular-nums; }
+    .muted { font-size: 15px; fill: #52606d; }
+    .track { fill: #eaeef2; }
+    .repos { fill: #728096; }
+    .apps { fill: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .surface { fill: #0d1117; stroke: #30363d; }
+      .rule { stroke: #30363d; }
+      .muted { fill: #9ca8b6; }
+      .track { fill: #21262d; }
+      .repos { fill: #8a99ad; }
+      .apps { fill: #58a6ff; }
+    }
+  </style>
+  <rect class="surface" x="0.5" y="0.5" width="599" height="499" rx="12"/>
+  <text class="title" x="24" y="46">GitHub portfolio</text>
+  <text class="muted" x="24" y="72">83 public repositories · 25 app and game platform entries</text>
+  <text class="heading" x="24" y="112">Repository breakdown</text>
+  <text class="label" x="24" y="149">App and game repos</text>
+<rect class="track" x="244" y="134" width="287" height="17" rx="4"/>
+<rect class="apps" x="244" y="134" width="140.16" height="17" rx="4"/>
+<text class="value" x="574" y="149" text-anchor="end">21</text>
+<text class="label" x="24" y="184">Courses and demos</text>
+<rect class="track" x="244" y="169" width="287" height="17" rx="4"/>
+<rect class="repos" x="244" y="169" width="287.00" height="17" rx="4"/>
+<text class="value" x="574" y="184" text-anchor="end">43</text>
+<text class="label" x="24" y="219">Language practice</text>
+<rect class="track" x="244" y="204" width="287" height="17" rx="4"/>
+<rect class="repos" x="244" y="204" width="100.12" height="17" rx="4"/>
+<text class="value" x="574" y="219" text-anchor="end">15</text>
+<text class="label" x="24" y="254">Forks</text>
+<rect class="track" x="244" y="239" width="287" height="17" rx="4"/>
+<rect class="repos" x="244" y="239" width="13.35" height="17" rx="4"/>
+<text class="value" x="574" y="254" text-anchor="end">2</text>
+<text class="label" x="24" y="289">Profile and config</text>
+<rect class="track" x="244" y="274" width="287" height="17" rx="4"/>
+<rect class="repos" x="244" y="274" width="13.35" height="17" rx="4"/>
+<text class="value" x="574" y="289" text-anchor="end">2</text>
+  <path class="rule" d="M24 314 H576"/>
+  <text class="heading" x="24" y="348">Apps and games by platform</text>
+  <text class="muted" x="24" y="369">Each edition counts once per supported platform.</text>
+  <text class="label" x="24" y="397">Android</text>
+<rect class="track" x="244" y="382" width="287" height="17" rx="4"/>
+<rect class="apps" x="244" y="382" width="287.00" height="17" rx="4"/>
+<text class="value" x="574" y="397" text-anchor="end">15</text>
+<text class="label" x="24" y="432">iOS</text>
+<rect class="track" x="244" y="417" width="287" height="17" rx="4"/>
+<rect class="apps" x="244" y="417" width="172.20" height="17" rx="4"/>
+<text class="value" x="574" y="432" text-anchor="end">9</text>
+<text class="label" x="24" y="467">Desktop</text>
+<rect class="track" x="244" y="452" width="287" height="17" rx="4"/>
+<rect class="apps" x="244" y="452" width="19.13" height="17" rx="4"/>
+<text class="value" x="574" y="467" text-anchor="end">1</text>
+</svg>

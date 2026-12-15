@@ -1,6 +1,8 @@
 import argparse
 import json
 import os
+import re
+from urllib.error import HTTPError
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -39,7 +41,53 @@ def fetch_repositories(owner):
         page += 1
 
 
-def count_repositories(repositories, manifest):
+def fetch_readme(repo):
+    name = quote(repo["full_name"], safe="/")
+    url = f"https://api.github.com/repos/{name}/readme"
+    headers = {"Accept": "application/vnd.github.raw+json"}
+    if token := os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        with urlopen(Request(url, headers=headers), timeout=12) as response:
+            return response.read(65536).decode("utf-8", errors="replace")
+    except HTTPError as error:
+        if error.code == 404:
+            return ""
+        raise
+
+
+PLATFORM_PATTERNS = {
+    "Android": r"\bandroid\b(?! studio)",
+    "iOS": r"\b(ios|iphone|ipad|ipados)\b",
+    "Desktop": r"\b(desktop|macos|mac|windows|linux)\b",
+}
+
+
+def readme_platforms(markdown, known_app):
+    """Use explicit platform labels first, then look for app descriptions."""
+    text = re.sub(r"```.*?```|<!--.*?-->", "", markdown, flags=re.S)
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"<[^>]+>|https?://\S+|[*_`#]", "", text).lower()
+    found = set()
+    for line in re.split(r"\n|(?<=[.!?])\s+", text):
+        if re.search(r"\b(planned|soon|future|roadmap|unsupported|not|coming|"
+                     r"requires|install|tutorial|course|practice|tests?|xcode|"
+                     r"android studio|simulator|previously|formerly)\b", line):
+            continue
+        label = re.match(r"^\s*[-+]?\s*(?:supported )?platforms?\s*:", line)
+        describes_app = re.search(r"\b(app|application|game)\b", line)
+        support = re.search(r"\b(runs on|available on|built for|supports)\b", line)
+        if not (label or describes_app or (known_app and support)):
+            continue
+        matches = {p for p, pattern in PLATFORM_PATTERNS.items()
+                   if re.search(pattern, line)}
+        if label and matches:
+            return matches
+        found.update(matches)
+    return found
+
+
+def count_repositories(repositories, manifest, load_readme=None):
     classifications = {}
     for group in ("apps", "coursework_and_demos", "language_practice", "profile_and_config"):
         entries = manifest[group]
@@ -65,6 +113,12 @@ def count_repositories(repositories, manifest):
             repo_counts["forks"] += 1
             continue
         group, platforms = classifications.get(repo["id"], ("pending", []))
+        if group in ("apps", "pending"):
+            markdown = load_readme(repo) if load_readme else repo.get("readme", "")
+            detected = readme_platforms(markdown, group == "apps")
+            if detected:
+                group, platforms = "apps", detected
+            print(repo["name"], sorted(platforms), "README" if detected else "fallback")
         repo_counts[group] += 1
         platform_counts.update(platforms)
         if group == "pending":
@@ -153,7 +207,9 @@ def main():
         repositories = json.loads(args.inventory.read_text())
     else:
         repositories = fetch_repositories(args.owner)
-    repo_counts, platform_counts = count_repositories(repositories, manifest)
+    repo_counts, platform_counts = count_repositories(
+        repositories, manifest, None if args.inventory else fetch_readme
+    )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(render_svg(repo_counts, platform_counts), encoding="utf-8")
 

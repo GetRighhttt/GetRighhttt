@@ -52,10 +52,6 @@ canceled and when.
 
 ![Stefan's GitHub Contributions](https://raw.githubusercontent.com/GetRighhttt/GetRighhttt/output/github-contribution-grid-snake-dark.svg)
 
-<p align="center">
-  <img src="assets/stefan-typing.gif" alt="Cartoon of Stefan nodding as he types at his desk" />
-</p>
-
 ## What I work with
 
 Android is where I'm most comfortable. Most of my work is in Android now. I built a lot of iOS apps in Swift and SwiftUI when I was learning mobile development, and lately I’ve been getting back into it. These are some of the languages and tools I work with or have explored in my repos.

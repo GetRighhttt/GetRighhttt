@@ -2,10 +2,11 @@ name: Refresh portfolio chart
 
 on:
   schedule:
-    - cron: "23 13 * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     paths:
+      - "README.md"
       - ".github/portfolio/**"
       - ".github/workflows/refresh-portfolio-chart.yml"
 

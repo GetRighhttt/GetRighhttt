@@ -1,10 +1,12 @@
 {
   "apps": {
+    "CreaXionz": {"id": 503858077, "platforms": ["Android", "iOS"]},
     "Crumbtrail": {"id": 860630607, "platforms": ["Android", "iOS"]},
-    "Currency-Converter": {"id": 557500710, "platforms": ["Android"]},
+    "Currency-Converter": {"id": 557500710, "platforms": ["Android", "iOS"]},
     "Digimon-Compose": {"id": 1426311026, "platforms": ["Android", "iOS"]},
     "DigimonAPIExample": {"id": 503417216, "platforms": ["Android"]},
-    "GRDrawingApp": {"id": 503858077, "platforms": ["Android"]},
+    "EC-Fishing": {"id": 1486147364, "platforms": ["Android", "iOS", "Desktop"]},
+    "Expense-Chaser": {"id": 1494072068, "platforms": ["iOS"]},
     "HackerNews": {"id": 566926071, "platforms": ["iOS"]},
     "Itunes": {"id": 492986211, "platforms": ["Android"]},
     "Movies-Shows-Artists": {"id": 509854873, "platforms": ["Android"]},
@@ -18,7 +20,7 @@
     "Rick-Morty-iOS": {"id": 571814813, "platforms": ["iOS"]},
     "Tasks-CRUD": {"id": 504947764, "platforms": ["Android"]},
     "ToDoList": {"id": 565514533, "platforms": ["iOS"]},
-    "TriviaGame": {"id": 565841509, "platforms": ["iOS"]},
+    "Trivia-Round-Builder": {"id": 565841509, "platforms": ["iOS"]},
     "UnitConverterCompose": {"id": 858982900, "platforms": ["Android"]},
     "Yelp-Maps": {"id": 631590969, "platforms": ["Android"]}
   },

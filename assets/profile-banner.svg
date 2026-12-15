@@ -1,27 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
-  <title id="title">Stefan Bayne, GetRighhttt</title>
-  <desc id="desc">A dark profile banner with a pixel-style phone and game controller, a nod to Stefan's mobile development and college gaming handle.</desc>
-  <rect width="1000" height="300" rx="24" fill="#111827"/>
-  <path d="M680 0v300M720 0v300M760 0v300M800 0v300M840 0v300M880 0v300M920 0v300M960 0v300M640 40h360M640 80h360M640 120h360M640 160h360M640 200h360M640 240h360M640 280h360" stroke="#1f2937" stroke-width="1"/>
-  <rect x="48" y="46" width="154" height="28" rx="7" fill="#263342"/>
-  <text x="61" y="65" font-family="monospace" font-size="14" font-weight="700" fill="#75e3ce">GetRighhttt</text>
-  <text x="46" y="140" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#f9fafb">Stefan Bayne</text>
-  <text x="49" y="182" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#cbd5e1">Mobile engineer · Android, iOS &amp; Kotlin Multiplatform</text>
-  <rect x="49" y="220" width="42" height="5" fill="#75e3ce"/>
-  <rect x="98" y="220" width="21" height="5" fill="#b7a4ee"/>
-  <rect x="126" y="220" width="10" height="5" fill="#eab88f"/>
-  <g shape-rendering="crispEdges">
-    <path d="M750 44h96v8h8v158h-8v8h-96v-8h-8V52h8z" fill="#72829b"/>
-    <path d="M758 53h80v153h-80z" fill="#101926"/>
-    <path d="M773 61h49v5h-49z" fill="#72829b"/>
-    <path d="M780 103h-8v8h-8v8h8v8h8v-8h-8v-8h8zM817 103h8v8h8v8h-8v8h-8v-8h8v-8h-8z" fill="#75e3ce"/>
-    <path d="M803 98h7l-15 40h-7z" fill="#b7a4ee"/>
-    <path d="M779 181h38v5h-38z" fill="#72829b"/>
-    <path d="M719 178h154v9h10v9h10v54h-10v9h-27v-9h-10v-10h-91v10h-10v9h-27v-9h-10v-54h10v-9h9z" fill="#b7a4ee"/>
-    <path d="M730 205h12v-12h12v12h12v12h-12v12h-12v-12h-12z" fill="#263342"/>
-    <path d="M851 195h12v12h-12zM869 213h12v12h-12z" fill="#263342"/>
-    <path d="M793 207h18v5h-18zM786 222h8v8h-8zM811 222h8v8h-8z" fill="#4c426c"/>
-    <path d="M693 82h8v8h-8zM898 138h8v8h-8zM705 148h5v5h-5z" fill="#75e3ce"/>
-    <path d="M880 59h8v8h-8zM920 203h6v6h-6z" fill="#eab88f"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Stefan Bayne · Mobile engineer</title>
+<desc id="desc">GetRighhttt. Android, iOS and Kotlin Multiplatform. A phone frames the setting sun over a palm-lined coast.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10274a"/><stop offset=".32" stop-color="#534579"/><stop offset=".56" stop-color="#fa6966"/><stop offset=".68" stop-color="#ffb95f"/><stop offset="1" stop-color="#ff8055"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#126886"/><stop offset="1" stop-color="#041d30"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#051929"/><stop offset=".34" stop-color="#051929"/><stop offset=".53" stop-color="#051929" stop-opacity=".9"/><stop offset=".75" stop-color="#051929" stop-opacity="0"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#99fff0"/><stop offset=".55" stop-color="#fff2bd"/><stop offset="1" stop-color="#fc886f"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="360" rx="22"/></clipPath>
+<path id="leaf" d="M0 0Q49-42 105 6Q82-6 72-4L68-10 69-4 56-6 49-14 52-6 37-5 33-10 34-5Q17-4 0 0Z"/>
+<g id="palm" fill="#041725">
+<path d="M-8 294Q28 140 0 0Q40 122 14 294Z"/>
+<use href="#leaf" transform="rotate(-23)"/><use href="#leaf" transform="rotate(13)"/><use href="#leaf" transform="rotate(46) scale(.88)"/><use href="#leaf" transform="rotate(-65) scale(.7)"/><use href="#leaf" transform="scale(-1 1) rotate(-32)"/><use href="#leaf" transform="scale(-1 1) rotate(6) scale(1.2)"/><use href="#leaf" transform="scale(-1 1) rotate(43)"/><use href="#leaf" transform="scale(-1 1) rotate(70) scale(.7)"/>
+</g>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H1200V360H0Z"/>
+<circle cx="905" cy="202" r="91" fill="#ffb363" opacity=".19"/>
+<circle cx="905" cy="202" r="66" fill="#ffe295"/>
+<path fill="#ff9669" d="M788 196h188l-105 4zM865 211h163l-135 4zM806 223h168l-91 5z"/>
+<path fill="#ffaa8c" opacity=".6" d="M615 143l110-13 28 3 78-5-68 12zM958 115l93-15 35 5 85-3-112 10zM660 175l89-10 35 2 57-2-125 12z"/>
+<path fill="#3c375b" d="M578 236l90-19 47 4 61-10 53 14 41 11zm376 0 76-18 27 3 68-17 75 5v27z"/>
+<path fill="url(#sea)" d="M0 235H1200V360H0Z"/>
+<path fill="#ffb56d" d="M812 235h191l-153 4 112 3-106 3 76 3-48 3 94 3-148 3 84-4-59-4 46-4-79-3 66-3zM860 262h98l-73 4 52 3-89 1 64-5zM882 279l83-2-53 5 26 2h-85zM879 295l56-4-34 6z"/>
+<path fill="#56c7cc" opacity=".7" d="M584 246h211l-87 4zm154 16 90-2-53 5zm243-15 166-5-97 6zm-25 22 124-7-89 8zm-321 12 211-4-100 7zm153 17 92-4-42 6zm137 8 92-7-66 9zm-242 16 132-7-98 10z"/>
+<path fill="#041725" d="M1200 259q-90-9-151 25t-87 42q-86 27-170 34h408Z"/>
+<use href="#palm" transform="translate(1089 148) rotate(-11) scale(.56)"/>
+<use href="#palm" transform="translate(1148 70) rotate(-6) scale(.96)"/>
+<rect x="810" y="34" width="190" height="296" rx="32" fill="none" stroke="#071d31" stroke-width="12"/>
+<rect x="810" y="34" width="190" height="296" rx="32" fill="none" stroke="url(#glass)" stroke-width="3"/>
+<rect x="875" y="47" width="60" height="10" rx="5" fill="#071d31"/>
+<path d="M876 315h58" stroke="#ffdbb8" stroke-width="4" stroke-linecap="round"/>
+<path d="M842 108q10-2 15 6 5-10 15-11m11-18q6-1 10 4 4-7 10-8m43 47q7-3 12 3 4-7 12-8" fill="none" stroke="#14223b" stroke-width="3" stroke-linecap="round"/>
+<rect width="1200" height="360" fill="url(#shade)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="66" y="82" font-size="21" font-weight="700" letter-spacing="4" fill="#77e4d0">MOBILE ENGINEER</text>
+<text x="61" y="179" font-size="86" font-weight="700" letter-spacing="-3" fill="#fff8e9">Stefan Bayne</text>
+<text x="66" y="236" font-size="29" fill="#dae7ee">Android<tspan dx="14" fill="#ff926f">·</tspan><tspan dx="14">iOS</tspan><tspan dx="14" fill="#ff926f">·</tspan><tspan dx="14">Kotlin Multiplatform</tspan></text>
+<text x="66" y="306" font-family="monospace" font-size="22" fill="#77e4d0">@GetRighhttt</text>
+</g></g></svg>

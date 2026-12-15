@@ -19,7 +19,7 @@ something. A few started with one thing I wanted to understand and turned into
 apps I kept adding to. I like having the old commits around so I can see what I
 understood at the time.
 
-![GitHub portfolio breakdown with repository and app platform counts](assets/github-breakdown.svg)
+<img src="assets/github-portfolio.png" width="540" alt="Illustration of Stefan coding above a chart of public repositories and app platforms, refreshed automatically" />
 
 ## Selected projects
 

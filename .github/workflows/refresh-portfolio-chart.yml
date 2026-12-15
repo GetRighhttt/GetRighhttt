@@ -23,15 +23,22 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install image dependency
+        run: python3 -m pip install Pillow==11.3.0
       - name: Test README classification
         run: python3 -B .github/portfolio/test_render.py
-      - name: Generate SVG
+      - name: Generate graphics
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 .github/portfolio/render.py
+        run: |
+          python3 .github/portfolio/render.py
+          python3 .github/portfolio/render_social.py
       - name: Commit chart changes
         run: |
-          git add -- assets/github-breakdown.svg
+          git add -- assets/github-breakdown.svg assets/github-portfolio.png
           if git diff --cached --quiet; then
             exit 0
           fi

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="1000" alt="Stefan Bayne, GetRighhttt. Mobile apps and side projects, with a phone and a game controller." />
+  <img src="assets/profile-banner.svg" width="1000" alt="Stefan Bayne, GetRighhttt. Mobile engineer working across Android, iOS, and Kotlin Multiplatform, with a phone and a game controller." />
 </p>
 
 # Hey, I'm Stefan

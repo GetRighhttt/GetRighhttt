@@ -39,6 +39,8 @@ I turned an early SwiftUI project into an illustrated field guide. You can compa
 
 A football game where you juke and spin past defenders on a 100-yard run. I used Kotlin to share the game loop and rendering across Android, iOS, and desktop. You can play with touch or a keyboard.
 
+[See my apps on the App Store](https://apps.apple.com/us/developer/stefan-lamario-bayne/id6843498983).
+
 ## Notes and examples
 
 I've learned Kotlin a few times at this point. My [Kotlin notes](https://github.com/GetRighhttt/Kotlin)
